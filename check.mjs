@@ -1,7 +1,7 @@
 // 게시 전 점검: node check.mjs
 import fs from 'node:fs';
 const d=JSON.parse(fs.readFileSync(new URL('items.json',import.meta.url),'utf8')),err=[];
-const K=['id','title','source','url','published','region','areas','added','summary','deep','answers'],A=['easy','num','apply','sql','check'];
+const K=['id','title','source','url','published','region','areas','added','summary','deep','answers'],A=['easy','num','apply','check'];
 const AREA=['특약','지역','인수','손익 모니터링','방법론'],ids=new Set(),urls=new Set();
 const BAD=/내 업무|우리 회사|우리 실적|담당 범위|범위 밖|사내|내 메모|[\w.+-]+@[\w-]+\.\w+/;
 for(const i of d){const e=m=>err.push(`${i.id}: ${m}`);

@@ -89,7 +89,7 @@ footer{background:var(--alt);color:var(--mute);font-size:13px;line-height:1.6;bo
 <footer><div class="wrap">요약과 답변은 AI가 공개 자료를 읽고 작성했습니다. 인용하기 전에 원문을 확인하세요.</div></footer>
 <script>
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const LABEL={easy:'쉽게 설명',num:'숫자 예시',apply:'실무에 적용',sql:'시험용 쿼리 틀',check:'이해도 점검 3문제'};
+const LABEL={easy:'쉽게 설명',num:'숫자 예시',apply:'실무에 적용',check:'이해도 점검 3문제'};
 let items=[],region='',homeY=0,at='';
 function md(s){let out='',ul=false,code=null;
   for(const raw of String(s||'').split('\n')){
